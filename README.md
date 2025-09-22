@@ -100,9 +100,11 @@ Visit: [http://127.0.0.1:5000/](http://127.0.0.1:5000/)
 ## 📸 Screenshots
 
 **Homepage**
+<img width="1783" height="879" alt="image" src="https://github.com/user-attachments/assets/5129fd07-8551-4a5f-8619-a0229ba4edf9" />
 *Display of all expenses and total.*
 
 **Add Expense Page**
+<img width="1787" height="920" alt="Screenshot 2025-09-22 213220" src="https://github.com/user-attachments/assets/98313da7-feb4-4c5c-bc34-ca067c939af2" />
 *Form to add new expenses.*
 
 ---
