@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>💰 Expense Tracker</h1>
+        <h2>Total Expenses: <span class="total">{{ total }}</span></h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Category</th>
+                    <th>Amount</th>
+                    <th>Description</th>
+                    <th>Created At</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for exp in expenses %}
+                <tr>
+                    <td>{{ exp.id }}</td>
+                    <td>{{ exp.category }}</td>
+                    <td>₹{{ exp.amount }}</td>
+                    <td>{{ exp.description }}</td>
+                    <td>{{ exp.created_at }}</td>
+                    <td><a class="delete-btn" href="{{ url_for('delete_expense', id=exp.id) }}">Delete</a></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <br>
+        <a class="add-btn" href="{{ url_for('add_expense') }}">➕ Add New Expense</a>
+    </div>
+</body>
+</html>
